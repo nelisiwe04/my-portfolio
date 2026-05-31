@@ -115,22 +115,3 @@ header p {
   font-size:     0.78rem;
   font-weight:   600;
 }
-
-.result-area{
-    padding: 28px 24px;
-}
-.result-label{
-    font-size: 32px;
-    margin-bottom: 10px;
-}
-.result-name{
-    font-size: 18px; 
-    margin-bottom: 8px;
-}
-.result-details{
-    font-size: 14px;
-    margin-bottom: 14px;
-}
-.result-grade{
-    padding: 8px 20px;
-}
